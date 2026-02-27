@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>image_file</h1>
+    <form action="image" method="post" enctype="multipart/form-data">
+    {% csrf_token %}
+    <input type="text" name="name"  placeholder="emp_name"><br>
+    <input type="number" name="salary" placeholder="emp_salary" required><br>
+    <input type="text" name="ex" placeholder="emp_expericence"required><br>
+    <input type="submit">
+    <input type="file" name="image">
+</body>
+</html>

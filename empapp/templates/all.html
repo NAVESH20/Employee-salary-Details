@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    {% if a %}
+    <form action="search" method="get">
+        <input type="text" name="name"><br>
+        <input type="submit" value="search">
+    </form>
+    
+    <table>
+        <tr>
+            <th>name</th>
+            <th>salary</th>
+            <th>expericence</th>
+            <th>bounce</th>
+        </tr>
+        {% for i in a %}
+        <tr>
+            <td>{{i.name}}</td>
+            <td>{{i.salary}}</td>
+            <td>{{i.ex}}</td>
+            <td>{{i.bonus}}</td>
+            <td><a href="/getdatas/{{i.id}}">edit</a></td>
+        </tr>
+        {% endfor %}
+        {% endif %}
+    </table>
+    <div class="contanter">
+        {% for i in all %}
+        <div class="item">
+            <img src="{{i.image.url}}" alt="" height="100px" width="100px">
+        <div class="con">
+            <h3>{{i.name}}</h3>
+            <p><span>{{i.salary}}</span><br>
+            <span>{{i.ex}}</span></p>
+        </div>
+
+        </div>
+        {% endfor %}
+    </div>
+
+</body>
+</html>

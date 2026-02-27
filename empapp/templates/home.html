@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Employee_Details</title>
+</head>
+<body>
+
+{% if msg %}
+<h1>{{msg}}</h1>
+{% endif %}
+
+    <h1>Employee_id</h1>
+    <form action="Postdata" method="post">
+    {% csrf_token %}
+    <input type="text" name="name"  placeholder="emp_name"><br>
+    <input type="number" name="salary" placeholder="emp_salary" required><br>
+    <input type="text" name="expericence" placeholder="emp_expericence"required><br>
+    <input type="submit">
+    </form>
+
+
+      <h1>Employee_updatedata</h1>
+    <form action="updatedata" method="post">
+    {% csrf_token %}
+    <input type="text" name="name"  placeholder="emp_name"><br>
+    <input type="number" name="salary" placeholder="emp_salary" required><br>
+    <input type="text" name="expericence" placeholder="emp_expericence"required><br>
+    <input type="submit">
+    </form>
+
+    <h1>emp data deleted</h1>
+     <form action="deleted" method="post">
+    {% csrf_token %}
+    <input type="text" name="name"  placeholder="emp_name">
+    <input type="submit">
+</body>
+</html>

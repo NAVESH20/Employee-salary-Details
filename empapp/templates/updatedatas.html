@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+     <form action="/updatedatas" method="post">
+    {% csrf_token %}
+    <input type="text" name="id" value="{{x.id}}"  placeholder="emp_id"><br>
+    <input type="text" name="name" value="{{x.name}}" placeholder="emp_name"><br>
+    <input type="number" name="salary" value="{{x.salary}}" placeholder="emp_salary" required><br>
+    <input type="text" name="expericence" value="{{x.expericence}}" placeholder="emp_expericence"required><br>
+    <input type="submit">
+    </form>
+</body>
+</html>
